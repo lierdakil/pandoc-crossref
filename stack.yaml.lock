@@ -5,20 +5,6 @@
 
 packages:
 - completed:
-    hackage: Cabal-syntax-3.10.3.0@sha256:5904508da905b34d995a704a86970de489cc4495dd981b1cfe5fb5baa2bde71b,7672
-    pantry-tree:
-      sha256: 9fc66c9d0e6d487de26a25453a9b87631871e77e0250456a28b2bc87aff4c569
-      size: 11052
-  original:
-    hackage: Cabal-syntax-3.10.3.0
-- completed:
-    hackage: Glob-0.10.2@sha256:dd2ddbecae8f84e8f4cacb5b856901a19c25ceaa11f2525d3ee88d034acb0081,2938
-    pantry-tree:
-      sha256: 3c9d365a19c0e15d7cf5e93ee994bdc81958c8e4056f43ec0408f34f1a3bb970
-      size: 1432
-  original:
-    hackage: Glob-0.10.2
-- completed:
     hackage: HUnit-1.6.2.0@sha256:1a79174e8af616117ad39464cac9de205ca923da6582825e97c10786fda933a4,1588
     pantry-tree:
       sha256: 4f20a5a33866171260d0ee1e256c27f53cc84d37a68d498c3e12347f4e3d05b4
@@ -26,12 +12,12 @@ packages:
   original:
     hackage: HUnit-1.6.2.0
 - completed:
-    hackage: JuicyPixels-3.3.9@sha256:8ccf945dfe1628b63985b0fd3a9b8248e9f5a2c1f2a75808c04b9fd530a04dbc,4045
+    hackage: JuicyPixels-3.3.10@sha256:179a31a89e3e2ae046bf97eeeb4aaec71ba7aae0679059ef976f49fbd78eada6,17639
     pantry-tree:
-      sha256: d48b94ab2e9d0cf7ecb83bc465101d68c01e162b7e869b3a016feeea6426b301
-      size: 2724
+      sha256: 3a13fe825c51861c538e5957e955661fc933c948c72489b31a4343a96644ce18
+      size: 28157
   original:
-    hackage: JuicyPixels-3.3.9
+    hackage: JuicyPixels-3.3.10
 - completed:
     hackage: OneTuple-0.4.3@sha256:0f5620933850a78b849c0988cbfc2288ab3274b89084bf6681f514143d3f822a,2420
     pantry-tree:
@@ -47,12 +33,12 @@ packages:
   original:
     hackage: Only-0.1
 - completed:
-    hackage: QuickCheck-2.18.0.0@sha256:8da924b1009c9f1352ff367ab03345e36795958c7bb6c156aa460e3100753dfd,8678
+    hackage: QuickCheck-2.19.0.0@sha256:8f8602ba510e19558ca8eb7eabf5830981068504d93dbac4525ecb669f178407,8728
     pantry-tree:
-      sha256: 721985f15de505c333b6368ac30ecd5b9caebd5d080eefcf813a91648943c099
+      sha256: 5b65bf1276c53022960d3d780cf2d62f45b75a056bd968bb9c4334fec6f5a5ab
       size: 2882
   original:
-    hackage: QuickCheck-2.18.0.0
+    hackage: QuickCheck-2.19.0.0
 - completed:
     hackage: StateVar-1.2.2@sha256:3c022c00485fe165e3080d5da6b3ca9c9b02f62c5deebc584d1b3d1309ce673e,1673
     pantry-tree:
@@ -61,12 +47,12 @@ packages:
   original:
     hackage: StateVar-1.2.2
 - completed:
-    hackage: aeson-2.3.2.0@sha256:9adf079015348cf24eacbe1f474c549aa7ccb59a412a61997368bf87cb732c66,6682
+    hackage: aeson-2.3.3.0@sha256:97aef017d687560f6a9fa9e770f29bd672a57721ea1af85e0f77d3a2b1c3d817,6445
     pantry-tree:
-      sha256: 83d3638b5e6db8802aa32b5330f12dbd8e633d4f655ce75a25ba8294330df999
-      size: 83440
+      sha256: ca7128db7783c8eec36c13624ec1c52304071a7ae64063b2e95d08f92f5b41ab
+      size: 83510
   original:
-    hackage: aeson-2.3.2.0
+    hackage: aeson-2.3.3.0
 - completed:
     hackage: aeson-pretty-0.8.11@sha256:cddae5ecbbc54d712f5fe3542178cde6f3801658f0907a334bd2660f4a1dbe35,2265
     pantry-tree:
@@ -250,13 +236,6 @@ packages:
   original:
     hackage: bytestring-0.12.1.0
 - completed:
-    hackage: cabal-doctest-1.0.13@sha256:2c0c3f2e72d741a56a0d6a66714c86c5b65777ef3aac5d95bb16a375944c5c49,2079
-    pantry-tree:
-      sha256: 0e382d5f2ba500bc1458984716b5aa073b121fb42be702f734411f6351c771f5
-      size: 335
-  original:
-    hackage: cabal-doctest-1.0.13
-- completed:
     hackage: call-stack-0.4.0@sha256:ac44d2c00931dc20b01750da8c92ec443eb63a7231e8550188cb2ac2385f7feb,1200
     pantry-tree:
       sha256: 04134fa69cdd824b4e4bb7f77e7173e0705f27deabdbbf99549c549400191e1e
@@ -278,13 +257,6 @@ packages:
   original:
     hackage: cassava-0.5.4.1
 - completed:
-    hackage: cborg-0.2.10.0@sha256:f7b2cbd8a73f511d5ddc249f27b1ee3c48c5b4522b763a0cb4e830fb05498874,5378
-    pantry-tree:
-      sha256: c8b121f807e971f621bf83b7c8ae986fa50f28bec94b6fbb62cddb7270fbdb1f
-      size: 2559
-  original:
-    hackage: cborg-0.2.10.0
-- completed:
     hackage: cereal-0.5.8.3@sha256:87a227c7b510217ea059db3dd59d9665edd8f0d1d3d8de39458e371a1d9402fb,2767
     pantry-tree:
       sha256: 2d570ae699908d131b63fe176115809982f86ec4589cdbf42848aa2ca79209cb
@@ -299,12 +271,12 @@ packages:
   original:
     hackage: character-ps-0.1
 - completed:
-    hackage: citeproc-0.14.2@sha256:426680c59930896b3c19b9cb4012e0562bf04130be08066c93abdd50b5bb92f3,6256
+    hackage: citeproc-0.14.3@sha256:f18b346bbeb2f5c3faaa4d57f627057dd717d9f9fb1ca57d944146b2b2f55a5f,6233
     pantry-tree:
-      sha256: e001aced3c8d46c29a5b305f1de957fd897f1af6ae76285568e3fe3d5d30025e
-      size: 89580
+      sha256: 332e36a984f393fb31665e52a750f2a4150e0e26c63ba6ba347ea97fbcfd936d
+      size: 89414
   original:
-    hackage: citeproc-0.14.2
+    hackage: citeproc-0.14.3
 - completed:
     hackage: cmdargs-0.10.22@sha256:0d1a33c3978fbcdda4f2543e62ac3ed8ad36152e141cdeebeece7e08d6529d63,4248
     pantry-tree:
@@ -327,26 +299,26 @@ packages:
   original:
     hackage: colour-2.3.7
 - completed:
-    hackage: commonmark-0.3.2@sha256:db0984439f1da329fdc630400706a7b356a5be651a4fc13f47bfab3db3e8ab79,3558
+    hackage: commonmark-0.4@sha256:4394ee1937dafe864fb6469d3b17ab61310862c0956e3497c54587860bbc1048,3744
     pantry-tree:
-      sha256: f99c14cc51e07274643f655c8c1e218b929afb7848473cd4bf58f6b2d36d3679
-      size: 1348
+      sha256: 72bbddde3da3e36fb25133bd6f24ac4eddacd2365fb735a33ca20d7dd9fa05e6
+      size: 1350
   original:
-    hackage: commonmark-0.3.2
+    hackage: commonmark-0.4
 - completed:
-    hackage: commonmark-extensions-0.2.8@sha256:2b10710e3fd395bd7b57315814c8903883c624ba4958019072481430994e70e4,3576
+    hackage: commonmark-extensions-0.3@sha256:a7c3e748fb305548ff4e5d710164398a53e5aeed58ec9d7e8dae5a0061ac6f1c,3592
     pantry-tree:
-      sha256: e94b403de9778d14d70b901817b50e4df11e5a0c8a50a0d029c50c53812ecb8c
-      size: 3451
+      sha256: 6596806e1a028967536c283255aa956d1eb22895b10612baa02d7af54e71e1d9
+      size: 3452
   original:
-    hackage: commonmark-extensions-0.2.8
+    hackage: commonmark-extensions-0.3
 - completed:
-    hackage: commonmark-pandoc-0.3.0.2@sha256:77abec0d00d7c8b8a44055628c0604401bca15bc95bdf5a2493e4c1747e2ca19,1153
+    hackage: commonmark-pandoc-0.3.1@sha256:16311135202101b76ef8d88c0bf75262ebb15f5ee54a031b3e0a71748453354b,1173
     pantry-tree:
-      sha256: 188c29ceaaa8a7ccf079528a250f054dbb11ecfccda06925a11b14073cb4f9bf
+      sha256: 00fac5f0466e3301554c0bacee6aaf178fe7240d4e1fa8582ce7b541f7937f28
       size: 328
   original:
-    hackage: commonmark-pandoc-0.3.0.2
+    hackage: commonmark-pandoc-0.3.1
 - completed:
     hackage: comonad-5.0.10@sha256:e8606e010e306f41019026e94b0676993c175260d1d8908e4518b2b06a40272b,3443
     pantry-tree:
@@ -354,20 +326,6 @@ packages:
       size: 1616
   original:
     hackage: comonad-5.0.10
-- completed:
-    hackage: conduit-1.3.6.1@sha256:4e5be34eeff16646eb7e13471c7ae7e8db59a3f7cc3125ecb1fc0ae3632baac9,5098
-    pantry-tree:
-      sha256: a39502d9c2334f4cd55416752696902fc3bbc4adf38f57c58809b7eb1f422838
-      size: 1957
-  original:
-    hackage: conduit-1.3.6.1
-- completed:
-    hackage: conduit-extra-1.3.8@sha256:e932b260dc50dd2a81c996f370798b19979acfd5cfa7bb6b685358e6846600bb,4473
-    pantry-tree:
-      sha256: 13af5b670b6b5733cbd850343eb45e33eff9c067a6972af8a622939699b27d86
-      size: 2332
-  original:
-    hackage: conduit-extra-1.3.8
 - completed:
     hackage: containers-0.6.8@sha256:bb2bec1bbc6b39a7c97cd95e056a5698ec45beb5d8feb6caae12af64e4bd823c,2670
     pantry-tree:
@@ -411,19 +369,19 @@ packages:
   original:
     hackage: cryptohash-md5-0.11.101.0
 - completed:
-    hackage: crypton-2.2.6@sha256:a9d4a1607c3f26565f9a483d8bcc5fca425c36b499ec5eba6ec4bb8d42e09761,43515
+    hackage: crypton-2.3.4@sha256:237013f4bf16a508aae33c4beeed3461dcc629216e7422d516ffed6ec9bfee1a,44287
     pantry-tree:
-      sha256: b964f0d5b07b3c42226d3cc710db0180a3347e818975bfade70ee735ae6c2c03
-      size: 63745
+      sha256: 7121fe42b891c939789cf8ed270c95348157826cd3d682473f1dd264d71ebbd1
+      size: 64414
   original:
-    hackage: crypton-2.2.6
+    hackage: crypton-2.3.4
 - completed:
-    hackage: crypton-asn1-encoding-0.10.0@sha256:45494a1723a047a815d0d620481c1028dca28a4ea5cf2554868687da90753961,2497
+    hackage: crypton-asn1-encoding-0.11.0@sha256:2ab057aeb962706e4519c1d724b6ab940fa7518bc6f872d27e51a45d962e02fd,2497
     pantry-tree:
-      sha256: c2ff6c426e6910075a971ee2801d200c8dc0f88cfcb8619534097902e6e655a8
-      size: 1011
+      sha256: 81b9fb0fdf59b515806d3de73ee24c540d45e4f09e4a7bb1080f3c258610a63b
+      size: 1012
   original:
-    hackage: crypton-asn1-encoding-0.10.0
+    hackage: crypton-asn1-encoding-0.11.0
 - completed:
     hackage: crypton-asn1-parse-0.10.0@sha256:4a2cfc4980957d1a279ef69137ee5f665c247ccd8bb962812d5b071d543893fb,1359
     pantry-tree:
@@ -460,33 +418,33 @@ packages:
   original:
     hackage: crypton-socks-0.6.2
 - completed:
-    hackage: crypton-x509-1.10.1@sha256:a3c51bb42aa3a34b275e39c1f6f799161f4ba8191de2f31eddbc75b078dd1a28,2089
+    hackage: crypton-x509-1.11.1@sha256:85436ef594d4433da5f83d00e76cab0b96127286829cfd56224dce0fef282ee7,2120
     pantry-tree:
-      sha256: b973ec4bd25db22141b11ba3b1807655e3cf3ad2ec4063f234905ab3bc37eb9b
-      size: 1195
+      sha256: a85efe428d4dacfe0ccfb84dbbde8f6021885def27ce23fa86361106f5f83701
+      size: 1256
   original:
-    hackage: crypton-x509-1.10.1
+    hackage: crypton-x509-1.11.1
 - completed:
-    hackage: crypton-x509-store-1.10.0@sha256:6131cbcadd5cfd46d3a6606d11fa17fd4c19979a06fe1f69b9151c5d1e21779a,1699
+    hackage: crypton-x509-store-1.10.2@sha256:1bc536e5f6b30aa37d56d69b0e8ba4d5ea6929179deea6cbad4ad3c870339f45,1827
     pantry-tree:
-      sha256: c887076e403c701dc5c43a04bec784c72722681f1742663086377a39bffd019b
-      size: 459
+      sha256: 542546325a813c7a1b8579b70c3e9d05a032ee4244ac32468a9042fabd2a4aae
+      size: 520
   original:
-    hackage: crypton-x509-store-1.10.0
+    hackage: crypton-x509-store-1.10.2
 - completed:
-    hackage: crypton-x509-system-1.10.0@sha256:a5c8689c33634812ee4fe5b30ac08591667083a9b0ea25d3c8bc9c4decc7c64d,1538
+    hackage: crypton-x509-system-1.10.2@sha256:d35813a022b0b482b30b836ee71130897f90a3e780b7bf842116280397f9b05e,1538
     pantry-tree:
-      sha256: b0afcab4f5a4631b8efc9f21f76010a5e567ce061bf7927aa6e3844d1db96b73
-      size: 512
+      sha256: e9ecea7743e7f9f2d72396d6eea483f64093dce5407f50ccab587ffa0244d9ef
+      size: 620
   original:
-    hackage: crypton-x509-system-1.10.0
+    hackage: crypton-x509-system-1.10.2
 - completed:
-    hackage: crypton-x509-validation-1.10.1@sha256:5cfd3971ea59d424fd64b979a2e323f1916cdb6a64a8a8a44c06164da174cff6,2070
+    hackage: crypton-x509-validation-1.11.0@sha256:f669b8d476c3db857f5c72204d6b44e019c8939dc6da16781e4c221cb45983e9,2092
     pantry-tree:
-      sha256: 16237370235eb1bdb9aede658b903a940379744fd3c12dadf507e59e926cf014
-      size: 765
+      sha256: db0e96bdae975d6dee63a87219e005d61c7e67fed3eb6a9dc52d83c1305387f7
+      size: 766
   original:
-    hackage: crypton-x509-validation-1.10.1
+    hackage: crypton-x509-validation-1.11.0
 - completed:
     hackage: data-default-0.8.0.2@sha256:d4a8c9ed574a43315262666c75efe1080e3913a653844d2a9ff36051a6211bee,1110
     pantry-tree:
@@ -558,19 +516,19 @@ packages:
   original:
     hackage: dlist-1.0
 - completed:
-    hackage: doclayout-0.6@sha256:5f396328fb1948d826da18ab1841ff6604a7f668129e954ab834aba1df025af9,2483
+    hackage: doclayout-0.6.1@sha256:e01a903bdbddc9f9e7875f91762eee54a949ade10b6f06a5517c72d75853ba2d,2480
     pantry-tree:
-      sha256: 80f490de86a11bc66407671db26f18f5b6caee7639964e598ce85f1d4eeef170
-      size: 1615
+      sha256: 9fbe1a2d4584050169a22c776d2b7091b6f406d3be3afb36d3ec8ce03b31bc58
+      size: 1616
   original:
-    hackage: doclayout-0.6
+    hackage: doclayout-0.6.1
 - completed:
-    hackage: doctemplates-0.11.1@sha256:7dcbc7225dc627d4132dde15d78b8479d250c66a0988bf4f9ece5ba06549f761,3012
+    hackage: doctemplates-0.12@sha256:ab4b4540bf4a93893b684ca29161a50d041856a57c2dc8caa44dc84b98959d03,3033
     pantry-tree:
-      sha256: 8a1192d875199dd98a239009eaf9c386253424ba97949be5e0a5baa8bfb69746
+      sha256: b841750698596a53da24c4dbbbf4678283cb79d6b046f6081f682bacd0c210b4
       size: 2369
   original:
-    hackage: doctemplates-0.11.1
+    hackage: doctemplates-0.12
 - completed:
     hackage: ech-config-0.0.2@sha256:5ed06dae7c7a342fc16a69804d2614e4dbe68da27d5ad79d5a7d024defa67e02,1323
     pantry-tree:
@@ -579,12 +537,12 @@ packages:
   original:
     hackage: ech-config-0.0.2
 - completed:
-    hackage: emojis-0.1.6@sha256:1a03347553271e746e85ed56bdf805f2f385955bbf442d4dde0dab41ad123ce0,1938
+    hackage: emojis-0.1.6.1@sha256:a2544ab68bff3718c95f50338f8b1ecf8a12e648a8d83becf01362326868a65c,1940
     pantry-tree:
-      sha256: d7676c406a505223f3beb3e77a3ddbf061a3673edb180a14587bb43cae09a393
+      sha256: bd6dd1fda7d941a35470eba66e036d4f8affa2b74595aeb939ce1f4abb36af12
       size: 483
   original:
-    hackage: emojis-0.1.6
+    hackage: emojis-0.1.6.1
 - completed:
     hackage: erf-2.0.0.0@sha256:11c5d3747d17b589009cbe9656ca792e4b5b2560d4aa44f6f1e80044794b1a8b,577
     pantry-tree:
@@ -600,6 +558,13 @@ packages:
   original:
     hackage: exceptions-0.10.7
 - completed:
+    hackage: fast-xml-0.2.0.2@sha256:4fc67ce3e9c235a0dd656c628d1fe7d3aeeefc0e0324a5bebf05f17f7f53cff9,5868
+    pantry-tree:
+      sha256: 2cef0899f5cd3396977d2bf1507ad8e33680d8c4730b5cb222d22f4b068737bc
+      size: 2368
+  original:
+    hackage: fast-xml-0.2.0.2
+- completed:
     hackage: file-embed-0.0.16.0@sha256:2e8983240c1faae020b4acef6d30f0281f5ec87c2f38736dc1dc5456355e22a5,1426
     pantry-tree:
       sha256: db5accce9e81e002bf05f839b5f410728b3761dce6e9ccc6cc6648fa0b8cdaff
@@ -613,6 +578,13 @@ packages:
       size: 3998
   original:
     hackage: filepath-1.4.301.0
+- completed:
+    hackage: flatparse-0.5.6.1@sha256:fe388e58855320108c9cee27b3fee3f4d34f7913f2ef1e0f40d39d26e4d283ce,4647
+    pantry-tree:
+      sha256: a46c2b9e4eecc1c8a22f1361dfd33ec33bca9db1d3c55711fb3d664e0b104c96
+      size: 2540
+  original:
+    hackage: flatparse-0.5.6.1
 - completed:
     hackage: ghc-bignum-1.3@sha256:bd2040ad43b139bd966bf764e240a4b3f435b79dfc11d0342decd61932818142,2789
     pantry-tree:
@@ -641,13 +613,6 @@ packages:
       size: 3645
   original:
     hackage: haddock-library-1.11.0
-- completed:
-    hackage: half-0.3.3@sha256:f1e2e1167a167a23097fd4be018f7785605e425326c4aa02922f03ae7ebdf392,1922
-    pantry-tree:
-      sha256: 24e95875bb7851f5fb19ad7da5e20136a52901a92dfccdb279c99d738eb4f43c
-      size: 501
-  original:
-    hackage: half-0.3.3
 - completed:
     hackage: happy-2.2@sha256:b3a984db884db17d4cbe31cd9cf3f4df5eb9b6224313bdddd49712eb40fb0dfb,5065
     pantry-tree:
@@ -873,6 +838,13 @@ packages:
   original:
     hackage: indexed-traversable-instances-0.1.2.1
 - completed:
+    hackage: insert-ordered-containers-0.4@sha256:0c14163bb90789c64b05d67c56ada4a1ce63e1cf65c7d3b6d60e0c1082d10c83,2436
+    pantry-tree:
+      sha256: 0686c9d5cef3621c356e5e010d6e91ed320ca54190abcd16c48fc7784fef9819
+      size: 543
+  original:
+    hackage: insert-ordered-containers-0.4
+- completed:
     hackage: integer-conversion-0.1.1@sha256:15d6b4bf8ac521d06ed324821b30c8c3baf3d2c2091f01c2370de6903dd4be43,2196
     pantry-tree:
       sha256: 781f17c6fe1cb90e9e685abb77ccca5e10b45eb247a81221485b9a1860982041
@@ -894,19 +866,19 @@ packages:
   original:
     hackage: integer-logarithms-1.0.5
 - completed:
-    hackage: iproute-1.8.0@sha256:66b4a53bcbd55b372fc0d487ccb808aece9772129ac04d524b64a3ab189948bc,1705
+    hackage: iproute-1.8.2@sha256:06608bc4fde75625c14c75ba794d0d4602467b35e64326be28f209733b0ce920,1705
     pantry-tree:
-      sha256: d8b7721a082b485d67f3eabdaa79bdd8b49a5d9333b5e395480c97662ecab46d
-      size: 906
+      sha256: e6a7e37fe07a98df12093426dcb4a795d1924a0866586b8a1336f286835609c3
+      size: 905
   original:
-    hackage: iproute-1.8.0
+    hackage: iproute-1.8.2
 - completed:
-    hackage: ipynb-0.2@sha256:d3ec93f44fac7ddeb06e5419d0577321831cc903ecb176ca6be5015c55e9893a,1906
+    hackage: ipynb-0.3@sha256:6e5925def86141032494aecc6c5d186431ce94d619b68c7fe8ed85ccbcedb42b,1714
     pantry-tree:
-      sha256: bda1f7814543c9601ce60560721380ee4cc2a3485c5832461d05b81000814aef
-      size: 813
+      sha256: c755c3317b21f6f910474f124e1d500f585d52434aac58b8c70e491246c3d756
+      size: 728
   original:
-    hackage: ipynb-0.2
+    hackage: ipynb-0.3
 - completed:
     hackage: isocline-1.1.0@sha256:fa2d29aa9736c498059c214930208d8762475de4b0d37611dd7ab8499fe8e985,2483
     pantry-tree:
@@ -992,13 +964,6 @@ packages:
   original:
     hackage: mime-types-0.1.2.2
 - completed:
-    hackage: mono-traversable-1.0.21.0@sha256:7e6269eadfa45fe8433e01f6dace1397eb3ae423931071634be806eb2ed73b17,2279
-    pantry-tree:
-      sha256: 9eb3d3b3350184c88ac717552d68b68a79d1a1425776a9f8e200c5df7294a986
-      size: 822
-  original:
-    hackage: mono-traversable-1.0.21.0
-- completed:
     hackage: mtl-2.3.1@sha256:5377696d7315e2ef31a8d15d67b22d733c20cac2caf8b26756ff8524c8217e6d,1868
     pantry-tree:
       sha256: ac3cf1dc9ef397512d4bf8f2c3fbe4d64fb8aabd253288b34bf86c09ae234d4f
@@ -1013,19 +978,19 @@ packages:
   original:
     hackage: mwc-random-0.15.3.0
 - completed:
-    hackage: network-3.2.13.0@sha256:2cad57093c4137b5d86f4608fb6d049e1d4ca1374f9862ed97689de7c68788df,5532
+    hackage: network-3.2.17.0@sha256:4c80d4742e4072f62da76d24287f7bbf87b5736132cb68665ef2addb032f27ee,5532
     pantry-tree:
-      sha256: b4798c2b4b5bf93f6701b5614a00e9fe80695dd27db9766e63724e2ddbb819c8
+      sha256: 035552b1a21b2cfa796c48e3fb656e1e35189c1df9aad96a1fd75640dd3764e6
       size: 4382
   original:
-    hackage: network-3.2.13.0
+    hackage: network-3.2.17.0
 - completed:
-    hackage: network-byte-order-0.1.9@sha256:15fd5626075c2675ac355b2f8ddd993c72c519475db086aee352eeb3aefd6715,699
+    hackage: network-byte-order-0.1.10@sha256:d3fad360ad85b0ed468e66f0c1c791bae525afccff008d1820bc619e343972e8,706
     pantry-tree:
-      sha256: bea50cad67957026eb8fe4cba02150abd8498247b6b18f2a8427bc58f73bd077
+      sha256: 478d666e6f4ec120e0e9aa44642b7804c418ae5e3b1ed338bb7b3b774ee44f63
       size: 275
   original:
-    hackage: network-byte-order-0.1.9
+    hackage: network-byte-order-0.1.10
 - completed:
     hackage: network-uri-2.6.4.2@sha256:6fffb57373962b5651a2db8b0af732098b3bf029a7ced76a9855615de2026588,3217
     pantry-tree:
@@ -1062,40 +1027,40 @@ packages:
   original:
     hackage: os-string-2.0.11
 - completed:
-    hackage: pandoc-3.14@sha256:13367c679410f5e38f99c4ab2cef51f2ccdd039c74e07813e0f93f03f52a766b,43593
+    hackage: pandoc-3.15@sha256:fb1087195d88e6882b6d77f257af694571c0ea9ce309698566689a40188e0c0f,44104
     pantry-tree:
-      sha256: d8adc25cb70b9a2bd351c484e242754f81303ee7b2d7a7b661d9bf10e43ef5db
-      size: 187970
+      sha256: 677c9e3d495e89609cdbcdc049bc01ce91e5937755c952c23cbca04a08afc445
+      size: 196249
   original:
-    hackage: pandoc-3.14
+    hackage: pandoc-3.15
 - completed:
-    hackage: pandoc-cli-3.14@sha256:832fcd0e194b99145c358c4b4102986e64aa9035f16eb17ebc2074fec9b7670c,3435
+    hackage: pandoc-cli-3.15@sha256:b47cd8abd9974427049dd6a1464da77ef1c7e2bf0f9d07b3098edea9f81614e8,3443
     pantry-tree:
-      sha256: 89f786cf234aaed14625a0bb411a7ea9f549ac0c19cc680149376c4698a6b605
+      sha256: 56752a100898126f688363f16f985e78fb8206bbe297ab5ed9b2d29839c4fcf0
       size: 659
   original:
-    hackage: pandoc-cli-3.14
+    hackage: pandoc-cli-3.15
 - completed:
-    hackage: pandoc-lua-engine-0.5.4.3@sha256:7204a380b7dbba5d804a38e0258258fc905ccfd946e4012ef687fecd18361e4a,7201
+    hackage: pandoc-lua-engine-0.5.5@sha256:9a1bf4088573dbfa4a4f29baeed8f5a846f09b13f6244fa68b337b79cf4603d5,7199
     pantry-tree:
-      sha256: 3b68166e36f8fa7e23551cb790f58d751bca59efc2ced5066d4627acd1e2a41a
+      sha256: ca9cf00c9376cae8b822e8da8566d53ab8b0521127014f8d241c301796250246
       size: 6891
   original:
-    hackage: pandoc-lua-engine-0.5.4.3
+    hackage: pandoc-lua-engine-0.5.5
 - completed:
-    hackage: pandoc-lua-marshal-0.3.3@sha256:6fd91360ebf40725fe6a829cf23fe70327cbae2fff8520c7fe24c9f25f8d870e,5475
+    hackage: pandoc-lua-marshal-0.4@sha256:aa207fe66e7aef4a015b75d82225dbddfd231d8c53c1c70a735c722559e19393,5597
     pantry-tree:
-      sha256: 06ea91f2d6e726535cbc856e807a282b7d8ee09f5ec475dd738c35707e7bfa3f
-      size: 3272
+      sha256: 4643c3ac7b989abce37000721852220e0065837081bd4c851216bbc1ef58ffbd
+      size: 3355
   original:
-    hackage: pandoc-lua-marshal-0.3.3
+    hackage: pandoc-lua-marshal-0.4
 - completed:
-    hackage: pandoc-types-1.23.1.2@sha256:c24c01af6d8b785d1cf711f22ad89a710a7d1b9ee458fdd911a1bdc0d857e361,3888
+    hackage: pandoc-types-1.24@sha256:f23813a0fafdb9c8bde75b0c234a8a0f6409a8dfe38eb605df388f5dc7ef94de,3853
     pantry-tree:
-      sha256: ad41661c1314cb7f681c59b393325077a634f2f149d9370652e6d328be9c9867
-      size: 799
+      sha256: a92090447d340daaf6ac63c0d0f993e6ee94024fa588de55cede788b982ba3b7
+      size: 827
   original:
-    hackage: pandoc-types-1.23.1.2
+    hackage: pandoc-types-1.24
 - completed:
     hackage: parallel-3.3.0.0@sha256:62ada58893e9bd760ae2d9fc37d6ca18c9ea6237cb52ab6ce60a77db304ff696,1747
     pantry-tree:
@@ -1195,13 +1160,6 @@ packages:
   original:
     hackage: regex-tdfa-1.3.2.7
 - completed:
-    hackage: resourcet-1.3.0@sha256:faa760fb28fb5c98fbe4867e375a775495cabc00926da81fa102dc991017d2c5,1739
-    pantry-tree:
-      sha256: 7d8da7c8bcbab08f5de8a1d7964d5224aeb160ac0843757539d81f07d4315886
-      size: 648
-  original:
-    hackage: resourcet-1.3.0
-- completed:
     hackage: safe-0.3.21@sha256:b928ea1645876788155b38ce85c7e46d157a1bb41d2b05f5770b13d60bc6a3f7,2400
     pantry-tree:
       sha256: ffc22bbfa2397e8b12a5ac0d867e4c93fea452d536f35f6f01f90fa326ee1652
@@ -1230,26 +1188,19 @@ packages:
   original:
     hackage: semigroupoids-6.0.2
 - completed:
-    hackage: serialise-0.2.6.1@sha256:e3ff5009a1d855cd1ad160bbfce47601a234e426bc1af237a2ee760cb5d95557,8778
+    hackage: skylighting-0.16.1.1@sha256:2090c822ef1f013fe51b9fd1a5ddbca4e87ebc8696403df0b90e98fa6590f405,13246
     pantry-tree:
-      sha256: edc9423010624b036f8bfa0c45fef731235b340d1f646412efec51f2788fa383
-      size: 4056
-  original:
-    hackage: serialise-0.2.6.1
-- completed:
-    hackage: skylighting-0.15.0.1@sha256:bbb4c3d6cb5a3c488f3220bcbf14e8ddd1b18b8dc1a9ce85a13a2c0f2cc9f9b0,13201
-    pantry-tree:
-      sha256: 82570928eb5d816bd8b26d0818a0203d63e4cf825ecfe499455ac71a304f6938
+      sha256: 9dad6a2d044fd6e173af5a674091103664be4d26036329d993bcf9686732f832
       size: 14850
   original:
-    hackage: skylighting-0.15.0.1
+    hackage: skylighting-0.16.1.1
 - completed:
-    hackage: skylighting-core-0.15.0.1@sha256:f50e92ffd6dc99e8305d86ccccf9a816f0a9f13992c684acc15f458d76efde68,7810
+    hackage: skylighting-core-0.16.1.1@sha256:d5707574f8ccadb7154e29cbda02578cde39fe761a05924ab2d0135258bbe1e9,7863
     pantry-tree:
-      sha256: 59bbd1a323b8bc8c6805e1c99180ff562cc3c8af7daa733e5d67897208be7a18
+      sha256: c2c76031a7483ddc91bdf02600ace7a8ffeddf3d5ae4b33fd48fba972e514b42
       size: 16562
   original:
-    hackage: skylighting-core-0.15.0.1
+    hackage: skylighting-core-0.16.1.1
 - completed:
     hackage: skylighting-format-ansi-0.1@sha256:4e525cb8fc5f13d9cf9d1f1d07120cc494d91bbfe39045c41b7ab6cf1c77a361,1353
     pantry-tree:
@@ -1258,12 +1209,12 @@ packages:
   original:
     hackage: skylighting-format-ansi-0.1
 - completed:
-    hackage: skylighting-format-blaze-html-0.1.2.2@sha256:e9f32554e0d76863066908e00a46c4e24fc17c4ce2a230c08fdb9ea22831e27d,1290
+    hackage: skylighting-format-blaze-html-0.1.3@sha256:5ec99edd248eaf93eb05ce9e23ea0cbed315328fabbe2c5c0f1cf449755da3dd,1567
     pantry-tree:
-      sha256: ab2e3835c7512d3684b2c32028eb631cedc746779c37207f5203e4ec3933c069
-      size: 299
+      sha256: aecbd142620aabefef703fe92ad2edfa576f417bd121c9a10f91a0a95a8eb8cc
+      size: 356
   original:
-    hackage: skylighting-format-blaze-html-0.1.2.2
+    hackage: skylighting-format-blaze-html-0.1.3
 - completed:
     hackage: skylighting-format-context-0.1.0.2@sha256:1eacb2bc470821c7fbe778e92b8915b9e45931a25c6a57e2b5edee3021d908c8,1335
     pantry-tree:
@@ -1384,12 +1335,12 @@ packages:
   original:
     hackage: terminal-size-0.3.4
 - completed:
-    hackage: texmath-0.13.3.5@sha256:7b5ecf2612eab066fb4829b6c0d551a01a2e4571bd392f4186e141bd8d605635,7137
+    hackage: texmath-0.13.5@sha256:cde0fcdae3272eaafe37db838d8035186fb4db9bd30c3420f8687999e15141b1,7462
     pantry-tree:
-      sha256: bbac4567b405891df20bfefb9cdf9f35eaff20763a0959af84e82ac7ce48ae17
-      size: 279971
+      sha256: dd4b5fde60af2f770c2cdfad5f9fddc3681f1d79c757bc55cb1b4a30889e2287
+      size: 285091
   original:
-    hackage: texmath-0.13.3.5
+    hackage: texmath-0.13.5
 - completed:
     hackage: text-2.1.1@sha256:94352aa4f11a1a1ec075e7c3673e9b57099bf88208f68d81d33615b605f2bdba,10653
     pantry-tree:
@@ -1398,12 +1349,12 @@ packages:
   original:
     hackage: text-2.1.1
 - completed:
-    hackage: text-builder-1.0.0.5@sha256:38a0ea8c7b35da8133d53bd098daf213d83839e4c06e5624dcc21bc7afda88c5,4825
+    hackage: text-builder-1.0.0.6@sha256:dd9876a1b351dc51625af74e143f97c532e8b339e8bdaebc036dd8c50b8f061a,4825
     pantry-tree:
-      sha256: 51f47b343e825fa4ce0df52e1268b0baba162a79c022c3cfe6e12fe4db9477de
+      sha256: 8c520c36e030d152c2aff93bdd24d78e109fa8bb8a443549372269824eea6d89
       size: 991
   original:
-    hackage: text-builder-1.0.0.5
+    hackage: text-builder-1.0.0.6
 - completed:
     hackage: text-builder-core-0.1.1.3@sha256:db38af5dc06ac7b0d7856a67877f2f48b5a71db001b5ebf0a6c8be6b96b64fff,2842
     pantry-tree:
@@ -1496,12 +1447,12 @@ packages:
   original:
     hackage: time-hourglass-0.3.0
 - completed:
-    hackage: tls-2.5.1@sha256:37335960e3c8549e12c2446f6e44576a62d67d77d4e617fd8d8ee20e4fe323ca,6585
+    hackage: tls-2.7.1@sha256:b09619fb83f95577292d35e7f13e7cd572d991c62c5a8621b9c3cbb4fe3014c6,7000
     pantry-tree:
-      sha256: 58ae98ed973f2d1d27f8c5762aa3832d337ca11eb9e456e8b5946f023dfe5b90
-      size: 7197
+      sha256: 0c4a1beff204e62bb85a3d87e10ef850146dba9ea5490c9dcad246ea2815cf76
+      size: 7428
   original:
-    hackage: tls-2.5.1
+    hackage: tls-2.7.1
 - completed:
     hackage: toml-parser-2.0.2.0@sha256:ba3a9243effcead0efbc9d947f71d11d95915f8f8568fe7914090714c6a1af0a,4048
     pantry-tree:
@@ -1524,19 +1475,12 @@ packages:
   original:
     hackage: transformers-compat-0.8
 - completed:
-    hackage: typed-process-0.2.13.0@sha256:257e4f6d4579e4a3f9a72503397c252e20d722fbd6531a8ce66f947f4f7b72fc,2231
+    hackage: typst-0.12.3@sha256:caf66bc2bac6cab2fc02542223d710464f5b910093f0a2b29ce4b91adcfa189b,4637
     pantry-tree:
-      sha256: 7c94a9b4925e3e7dd97bc686e26ec18b2ada2e9e91e4c7c2299dc5c8198906c1
-      size: 531
+      sha256: 4493b63de2159f1cc43fc01f825de3c98f683117d705a0ca3a33811ee55981ea
+      size: 156809
   original:
-    hackage: typed-process-0.2.13.0
-- completed:
-    hackage: typst-0.12.1@sha256:6ad7675268ec5fcb95ac60fb4eb872078c96bcbe9379328cf25da156ad92f90c,4192
-    pantry-tree:
-      sha256: b827733f0a2a2bc7fa1445139dca818223db5784166afcf1d8181dda0f7944d1
-      size: 156165
-  original:
-    hackage: typst-0.12.1
+    hackage: typst-0.12.3
 - completed:
     hackage: typst-symbols-0.3@sha256:4ab70a45f8e2c90f282ed6af19eeefb098b799aa55d33d93d264c001e2852a58,948
     pantry-tree:
@@ -1587,19 +1531,12 @@ packages:
   original:
     hackage: unix-time-0.6.0
 - completed:
-    hackage: unliftio-core-0.2.1.0@sha256:f6a2736f858b5390d9384dca43d3ea4d96e9ca17217791791ca4951ba6e8072a,996
+    hackage: unordered-containers-0.2.21.1@sha256:56ff0565dfa28c7ea51db427d1aa5bf7d171f5a596ae8d357b93891a9b1cdc0c,3860
     pantry-tree:
-      sha256: a585417c216bb1a20be0b53a62b6fed6891ff4e30872ec2d706c144eac81e2ec
-      size: 327
+      sha256: 350aa2624cf6e12cb88e9cc7aef046c5c708334dd80b4f3f5c31289737a94178
+      size: 1848
   original:
-    hackage: unliftio-core-0.2.1.0
-- completed:
-    hackage: unordered-containers-0.2.21@sha256:c5de1fb3377ed3c5f4cd851a771d1acc5c37d2f6bef0a499295c0e8857da5605,3987
-    pantry-tree:
-      sha256: e60c9f5dcacee1c8230534bc7d29224015341c956b63464fb7884a6de8b3614d
-      size: 1779
-  original:
-    hackage: unordered-containers-0.2.21
+    hackage: unordered-containers-0.2.21.1
 - completed:
     hackage: utf8-string-1.0.2@sha256:79416292186feeaf1f60e49ac5a1ffae9bf1b120e040a74bf0e81ca7f1d31d3f,1538
     pantry-tree:
@@ -1629,12 +1566,12 @@ packages:
   original:
     hackage: vector-0.13.2.0
 - completed:
-    hackage: vector-algorithms-0.9.1.0@sha256:ccb940a004509aa908a16fa6b9b9f4e409e8a660fb5dd4c88274c8df16b1ffbf,3719
+    hackage: vector-algorithms-0.9.1.2@sha256:b4a3cbd91aa4f508d31f36bf5ca5f34e5c7de69c93498729a96f672eda148fdc,4602
     pantry-tree:
-      sha256: e3d026808ef11cb4279738582cbe8c4fb733a7f943f22f04858c775f14ba26b6
-      size: 1510
+      sha256: 0b691cca0fee438879f1d75289408090ec39deba0d7dcd476547992265a3e147
+      size: 1583
   original:
-    hackage: vector-algorithms-0.9.1.0
+    hackage: vector-algorithms-0.9.1.2
 - completed:
     hackage: vector-binary-instances-0.2.5.2@sha256:9ba8f2c5a9527821ab47bbd991dd7b7533bcaa68662c84c4f16b871655117ceb,2728
     pantry-tree:
@@ -1671,26 +1608,12 @@ packages:
   original:
     hackage: xml-1.3.14
 - completed:
-    hackage: xml-conduit-1.10.1.0@sha256:0e2416a214a326298df596f255c16acd6da69a9b14d5726c2b8fb7b8156765fe,3058
+    hackage: yamlet-1.0.0.2@sha256:fc9654d427a0f21efaaf54a4b41618202d6699f33aec1518f1fd6a5d7acdd188,8166
     pantry-tree:
-      sha256: 666b71bae104b580e5645b99fa5a5abc8b28c3d92b2499090be7a40a16d99966
-      size: 914
-  original:
-    hackage: xml-conduit-1.10.1.0
-- completed:
-    hackage: xml-types-0.3.8@sha256:0d1420f967a5f6439dc03f554b4d77cf15f9ff0aa58fa408efc52ca16459119b,1358
-    pantry-tree:
-      sha256: e6eaf3fcb6d42b741b09d051ad25a1bd6e21f8b13f68406203af41f3ce033ff1
-      size: 215
-  original:
-    hackage: xml-types-0.3.8
-- completed:
-    hackage: yamlet-1.0.0.1@sha256:50ac83a8abca42c3f0970e3e261c9db5ef16306e9ba5e3b21927f56752e0d35e,8166
-    pantry-tree:
-      sha256: f9580e37cbe85ee39977d948ad1659e270402fd88add7b8e7d17a1699f762d23
+      sha256: 3d83378ab464f50f541a2c5ce1376208c5bdaeb5b7e42ec38658b4a0c9d3df96
       size: 160297
   original:
-    hackage: yamlet-1.0.0.1
+    hackage: yamlet-1.0.0.2
 - completed:
     hackage: yamlet-aeson-1.0.0.1@sha256:1af9a0cc79d669c422181e238c0bd5034e6623abda94f484bf159e5ea082be24,4138
     pantry-tree:
