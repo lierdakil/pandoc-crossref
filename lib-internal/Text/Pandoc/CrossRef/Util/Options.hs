@@ -27,6 +27,8 @@ import Text.Pandoc.Definition
 
 data Options = Options { cref :: Bool
                        , chaptersDepth   :: Int
+                       , chaptersIgnoreTop :: Int
+                       , chaptersOmitImplicit :: Maybe Bool
                        , listings :: Bool
                        , codeBlockCaptions  :: Bool
                        , autoSectionLabels  :: Bool

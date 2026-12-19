@@ -675,6 +675,37 @@ A list of variables follows.
 -   `chaptersDepth`, default `1`: header level to treat as "chapter". If
     `chaptersDepth>1`, then items will be prefixed with several numbers,
     corresponding to header numbers, e.g. `fig. 1.4.3`.
+-   `chaptersIgnoreTop`, default `0`: number of topmost header levels to
+    ignore for numbering purposes. Headers at levels from `1` to
+    `chaptersIgnoreTop` inclusive are treated somewhat like `.unnumbered`
+    headers: they neither increment nor reset any counters, and don't contribute
+    to rendered numbers.
+
+    This is useful when top-level headers (e.g. "parts") shouldn't affect
+    chapter numbering: with `chapters: true`, `chaptersDepth: 2` and
+    `chaptersIgnoreTop: 1`, chapters are numbered globally (`1`, `2`, `3`)
+    instead of restarting under each part. 
+
+
+    Note that ignored headers can't be referenced, and their titles are not
+    numbered even with `numberSections` enabled.
+-   `chaptersOmitImplicit`, default: `true` when `chaptersIgnoreTop` is
+    positive, `false` otherwise: controls whether implicit counter slots are
+    omitted from rendered numbers. When a header appears at a level deeper than
+    the current counter depth (e.g. a document that starts at `##`, or a header
+    following a skipped `.unnumbered` header), the missing levels are filled
+    with placeholder entries, which normally render as `0` (or `1` with
+    `numberSections` enabled), e.g. `sec. 0.0.1`. If `chaptersOmitImplicit` is
+    true, these placeholders are omitted instead, e.g. `sec. 1`.
+
+    Note the interaction with `chaptersIgnoreTop`: ignoring top levels only
+    stops them from incrementing or resetting counters, it doesn't by itself
+    remove their slots from rendered numbers. With `chaptersIgnoreTop: 1` and
+    `chaptersOmitImplicit: false`, references still include the ignored level as
+    `0` (e.g. `sec. 0.1`, `fig. 0.1.1`). Leaving `chaptersOmitImplicit` unset
+    makes it follow `chaptersIgnoreTop`, so the ignored "part" level disappears
+    from references entirely (`sec. 1`). Setting the flag explicitly overrides
+    this default in either direction.
 -   `numberSections`, default `false`: if True, pandoc-crossref will
     prepend section number to section titles (as counted by
     pandoc-crossref itself). This also makes pandoc-crossref assign missing

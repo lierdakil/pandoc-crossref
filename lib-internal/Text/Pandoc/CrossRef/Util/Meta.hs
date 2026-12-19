@@ -21,6 +21,7 @@ with this program; if not, write to the Free Software Foundation, Inc.,
 module Text.Pandoc.CrossRef.Util.Meta (
     getMetaList
   , getMetaBool
+  , getOptionalMetaBool
   , getMetaInlines
   , getMetaBlock
   , getMetaString
@@ -43,6 +44,9 @@ getMetaList f name meta i = maybe def f $ lookupMeta name meta >>= getList i
 getMetaBool :: T.Text -> Meta -> Bool
 getMetaBool = getScalar toBool
 
+getOptionalMetaBool :: T.Text -> Meta -> Maybe Bool
+getOptionalMetaBool = getScalar (\n -> Just . toBool n)
+
 getMetaInlines :: T.Text -> Meta -> [Inline]
 getMetaInlines = getScalar toInlines
 
@@ -60,6 +64,9 @@ class Def a where
 
 instance Def Bool where
   def' = False
+
+instance Def (Maybe Bool) where
+  def' = Nothing
 
 instance Def [a] where
   def' = []

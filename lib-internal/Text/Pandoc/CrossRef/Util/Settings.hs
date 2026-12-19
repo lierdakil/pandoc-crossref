@@ -59,6 +59,7 @@ defaultMeta =
      cref False
   <> chapters False
   <> chaptersDepth (MetaString "1")
+  <> chaptersIgnoreTop (MetaString "0")
   <> listings False
   <> codeBlockCaptions False
   <> autoSectionLabels False

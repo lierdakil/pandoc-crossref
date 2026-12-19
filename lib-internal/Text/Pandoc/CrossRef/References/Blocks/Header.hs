@@ -29,6 +29,7 @@ import Data.Sequence (ViewR(..))
 import qualified Data.Text as T
 import Text.Pandoc.Definition
 import Text.Read (readMaybe)
+import Data.Maybe (fromMaybe)
 
 import Text.Pandoc.CrossRef.References.Types
 import Text.Pandoc.CrossRef.References.Monad
@@ -43,14 +44,12 @@ runHeader n (label, cls, attrs) text' = do
   wsReferences . stHiddenHeaderLevel %= filter \HiddenHeader{hhLevel} -> hhLevel < n
   hhHidden <- checkHidden attrs
   wsReferences . stHiddenHeaderLevel %= (HiddenHeader { hhLevel = n, hhHidden }:)
+  opts@Options{..} <- use wsOptions
+  label' <- mangleLabel
 
-  if "unnumbered" `elem` cls
-    then do
-      label' <- mangleLabel
-      replaceRecurse $ Header n (label', cls, attrs) text'
+  if "unnumbered" `elem` cls || n <= chaptersIgnoreTop
+    then replaceRecurse $ Header n (label', cls, attrs) text'
     else do
-      opts@Options{..} <- use wsOptions
-      label' <- mangleLabel
       wsReferences . ctrsAt PfxSec %= \cc ->
         let ln = length cc
             cl i = lookup "label" attrs <|> customHeadingLabel n i <|> customLabel (Pfx PfxSec) i
@@ -65,8 +64,14 @@ runHeader n (label, cls, attrs) text' = do
                 | ln == n = inc cc
                 | otherwise = cc <> implicitChapters S.|> (1,cl 1)
             implicitChapters
-              | numberSections = S.replicate (n-ln-1) (1, Nothing)
-              | otherwise = S.replicate (n-ln-1) (0, Nothing)
+              | numberSections = S.replicate (n-ln-1) (1, fillerLabel)
+              | otherwise = S.replicate (n-ln-1) (0, fillerLabel)
+            -- An empty label renders as empty text, which chapPrefix filters
+            -- out, so slots for ignored levels leave no trace in rendered
+            -- numbers, while positional integrity of the counter is kept.
+            fillerLabel
+              | fromMaybe (chaptersIgnoreTop >= 1) chaptersOmitImplicit = Just ""
+              | otherwise = Nothing
         in cc'
       cc <- use $ wsReferences . ctrsAt PfxSec
       globCtr <- wsReferences . stGlob <<%= (+ 1)

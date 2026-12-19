@@ -1,0 +1,48 @@
+\section{Part I}\label{part-i}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={A figure under a
+part, before any chapter}]{img.png}}
+\caption{A figure under a part, before any chapter}\label{fig:underpart}
+\end{figure}
+
+\subsection{Chapter 1}\label{sec:ch1}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={A figure in chapter
+1}]{img.png}}
+\caption{A figure in chapter 1}\label{fig:fig11}
+\end{figure}
+
+\subsubsection{Section 1.1}\label{sec:sec11}
+
+\paragraph{Section 1.1.1}\label{sec:sec111}
+
+References: sec.~\ref{sec:ch1}, sec.~\ref{sec:sec11},
+sec.~\ref{sec:sec111}, fig.~\ref{fig:fig11}, fig.~\ref{fig:underpart}.
+
+\section{Part II}\label{part-ii}
+
+\subsection{Chapter 2}\label{sec:ch2}
+
+\begin{figure}
+\centering
+\pandocbounded{\includegraphics[keepaspectratio,alt={A figure in chapter
+2}]{img.png}}
+\caption{A figure in chapter 2}\label{fig:fig21}
+\end{figure}
+
+\subsubsection{Section 2.1}\label{sec:sec21}
+
+\section{Part III}\label{part-iii}
+
+\subsection{Chapter 3}\label{sec:ch3}
+
+Parts are not referenceable: sec.~\ref{sec:part}.
+
+Global chapter numbering: sec.~\ref{sec:ch1}, sec.~\ref{sec:ch2},
+sec.~\ref{sec:ch3}.
+
+Chapter-relative figures: fig.~\ref{fig:fig11}, fig.~\ref{fig:fig21}.

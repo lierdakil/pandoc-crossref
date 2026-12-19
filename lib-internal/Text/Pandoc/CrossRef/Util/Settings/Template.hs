@@ -75,6 +75,7 @@ makeCon' t accName = do
     blkT <- [t|$(conT t) -> [Block]|]
     fmtT <- [t|$(conT t) -> Maybe Format|]
     boolT <- [t|$(conT t) -> Bool|]
+    mbBoolT <- [t|$(conT t) -> Maybe Bool|]
     strT <- [t|$(conT t) -> Text|]
     intT <- [t|$(conT t) -> Int|]
     tmplT <- [t|$(conT t) -> Template|]
@@ -87,6 +88,7 @@ makeCon' t accName = do
     body <-
       if
       | t' == boolT -> [|getMetaBool $(varName) $(dtv)|]
+      | t' == mbBoolT -> [|getOptionalMetaBool $(varName) $(dtv)|]
       | t' == intT -> [|read $ T.unpack $ getMetaString $(varName) $(dtv)|]
       | t' == funT -> [|tryCapitalizeM (flip (getMetaList (toInlines $(varName))) $(dtv)) $(varName)|]
       | t' == inlT -> [|getMetaInlines $(varName) $(dtv)|]

@@ -2,6 +2,7 @@
 cref: false
 chapters: false
 chaptersDepth: 1
+chaptersIgnoreTop: "0"
 listings: false
 codeBlockCaptions: true
 autoSectionLabels: false
