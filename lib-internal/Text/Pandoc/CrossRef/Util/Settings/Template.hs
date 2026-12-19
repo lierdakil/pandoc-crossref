@@ -21,7 +21,6 @@ with this program; if not, write to the Free Software Foundation, Inc.,
 module Text.Pandoc.CrossRef.Util.Settings.Template where
 
 import Data.List
-import qualified Data.Map as M
 import Data.Text (Text)
 import qualified Data.Text as T
 import Language.Haskell.TH hiding (Inline)
@@ -58,7 +57,7 @@ dropQualifiers (Name occ _) = mkName (occString occ)
 
 makeAcc :: Name -> Q [Dec]
 makeAcc (dropQualifiers -> accName) = do
-    body <- [| Meta . M.singleton $(liftString $ show accName) . toMetaValue |]
+    body <- [| flip (setMeta $(liftString $ show accName)) nullMeta |]
     sig <- [t|forall a. ToMetaValue a => a -> Meta|]
     return
       [ SigD accName sig

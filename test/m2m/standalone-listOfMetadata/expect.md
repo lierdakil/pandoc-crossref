@@ -1,39 +1,110 @@
 ---
-autoEqnLabels: false
-autoSectionLabels: false
-ccsDelim: ", "
-ccsLabelSep: " --- "
-ccsTemplate: $$i$$$$ccsLabelSep$$$$t$$
-chapDelim: .
+cref: false
 chapters: false
 chaptersDepth: 1
+listings: false
 codeBlockCaptions: true
-cref: false
-crossrefYaml: pandoc-crossref.yaml
+autoSectionLabels: false
+numberSections: false
+sectionsDepth: "0"
+figLabels: arabic
 eqLabels: arabic
-eqnBlockInlineMath: false
+tblLabels: arabic
+lstLabels: arabic
+secLabels: arabic
+figureTitle: Figure
+tableTitle: Table
+listingTitle: Listing
+titleDelim: ":"
+chapDelim: .
+rangeDelim: "-"
+pairDelim: ", "
+lastDelim: ", "
+refDelim: ", "
+figPrefix:
+- fig.
+- figs.
+eqnPrefix:
+- eq.
+- eqns.
+tblPrefix:
+- tbl.
+- tbls.
+lstPrefix:
+- lst.
+- lsts.
+secPrefix:
+- sec.
+- secs.
+figPrefixTemplate: $$p$$ $$i$$
+eqnPrefixTemplate: $$p$$ $$i$$
+tblPrefixTemplate: $$p$$ $$i$$
+lstPrefixTemplate: $$p$$ $$i$$
+secPrefixTemplate: $$p$$ $$i$$
 eqnBlockTemplate: |
   +:-------------------------------------------------------------:+------:+
   | $$t$$                                                         | $$i$$ |
   +---------------------------------------------------------------+-------+
-eqnDisplayTemplate: $$e$$
 eqnIndexTemplate: ($$i$$)
-eqnInlineTableTemplate: $$e$$
 eqnInlineTemplate: $$e$$$$equationNumberTeX$${$$i$$}
-eqnPrefix:
-- eq.
-- eqns.
-eqnPrefixTemplate: $$p$$ $$i$$
-equationNumberTeX: \\qquad
-figLabels: arabic
-figPrefix:
-- fig.
-- figs.
-figPrefixTemplate: $$p$$ $$i$$
+eqnBlockInlineMath: false
+refIndexTemplate: $$i$$$$suf$$
+subfigureRefIndexTemplate: $$i$$$$suf$$ ($$s$$)
+secHeaderTemplate: $$i$$$$secHeaderDelim[n]$$$$t$$
+secHeaderDelim: 
+lofTitle: |
+  # List of Figures
+lotTitle: |
+  # List of Tables
+lolTitle: |
+  # List of Listings
+listOfMetadata: true
 figureTemplate: $$figureTitle$$ $$i$$$$titleDelim$$ $$t$$
-figureTitle: Figure
-lastDelim: ", "
+tableTemplate: $$tableTitle$$ $$i$$$$titleDelim$$ $$t$$
+listingTemplate: $$listingTitle$$ $$i$$$$titleDelim$$ $$t$$
+lofItemTemplate: |
+  $$lofItemTitle$$$$i$$$$listItemTitleDelim$$ $$t$$\
+lotItemTemplate: |
+  $$lotItemTitle$$$$i$$$$listItemTitleDelim$$ $$t$$\
+lolItemTemplate: |
+  $$lolItemTitle$$$$i$$$$listItemTitleDelim$$ $$t$$\
+listItemTitleDelim: .
+crossrefYaml: pandoc-crossref.yaml
+subfigureChildTemplate: $$i$$
+subfigureTemplate: $$figureTitle$$ $$i$$$$titleDelim$$ $$t$$. $$ccs$$
+subfigLabels: alpha a
+ccsDelim: ", "
+ccsLabelSep: " --- "
+ccsTemplate: $$i$$$$ccsLabelSep$$$$t$$
+tableEqns: false
+autoEqnLabels: false
+subfigGrid: false
 linkReferences: false
+nameInLink: false
+equationNumberTeX: \\qquad
+eqnDisplayTemplate: $$e$$
+eqnInlineTableTemplate: $$e$$
+standalone: true
+list-of-listings: |
+  # List of Listings
+
+  ::: {.list .list-of-lst}
+  1\. Listing caption 1\
+
+  2\. Listing caption 2\
+
+  3\. Listing caption 3\
+
+  4\. Listing caption 4\
+  :::
+list-of-tables: |
+  # List of Tables
+
+  ::: {.list .list-of-tbl}
+  1\. My table\
+
+  2\. Table\
+  :::
 list-of-figures: |
   # List of Figures
 
@@ -56,77 +127,6 @@ list-of-figures: |
 
   9\. 9\
   :::
-list-of-listings: |
-  # List of Listings
-
-  ::: {.list .list-of-lst}
-  1\. Listing caption 1\
-
-  2\. Listing caption 2\
-
-  3\. Listing caption 3\
-
-  4\. Listing caption 4\
-  :::
-list-of-tables: |
-  # List of Tables
-
-  ::: {.list .list-of-tbl}
-  1\. My table\
-
-  2\. Table\
-  :::
-listings: false
-listingTemplate: $$listingTitle$$ $$i$$$$titleDelim$$ $$t$$
-listingTitle: Listing
-listItemTitleDelim: .
-listOfMetadata: true
-lofItemTemplate: |
-  $$lofItemTitle$$$$i$$$$listItemTitleDelim$$ $$t$$\
-lofTitle: |
-  # List of Figures
-lolItemTemplate: |
-  $$lolItemTitle$$$$i$$$$listItemTitleDelim$$ $$t$$\
-lolTitle: |
-  # List of Listings
-lotItemTemplate: |
-  $$lotItemTitle$$$$i$$$$listItemTitleDelim$$ $$t$$\
-lotTitle: |
-  # List of Tables
-lstLabels: arabic
-lstPrefix:
-- lst.
-- lsts.
-lstPrefixTemplate: $$p$$ $$i$$
-nameInLink: false
-numberSections: false
-pairDelim: ", "
-rangeDelim: "-"
-refDelim: ", "
-refIndexTemplate: $$i$$$$suf$$
-secHeaderDelim: 
-secHeaderTemplate: $$i$$$$secHeaderDelim[n]$$$$t$$
-secLabels: arabic
-secPrefix:
-- sec.
-- secs.
-secPrefixTemplate: $$p$$ $$i$$
-sectionsDepth: "0"
-standalone: true
-subfigGrid: false
-subfigLabels: alpha a
-subfigureChildTemplate: $$i$$
-subfigureRefIndexTemplate: $$i$$$$suf$$ ($$s$$)
-subfigureTemplate: $$figureTitle$$ $$i$$$$titleDelim$$ $$t$$. $$ccs$$
-tableEqns: false
-tableTemplate: $$tableTitle$$ $$i$$$$titleDelim$$ $$t$$
-tableTitle: Table
-tblLabels: arabic
-tblPrefix:
-- tbl.
-- tbls.
-tblPrefixTemplate: $$p$$ $$i$$
-titleDelim: ":"
 ---
 
 ![Figure 1: 1](fig1.png){#fig:1}
