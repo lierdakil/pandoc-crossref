@@ -1,3 +1,7 @@
+## 0.3.27
+
+-   Support pandoc 3.15 (Daeho Ro)
+
 ## 0.3.26
 
 -   Update for pandoc 3.12. No functional changes.
