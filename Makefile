@@ -41,7 +41,7 @@ stack.yaml: cabal.project.freeze stack.template.yaml .github/workflows/haskell.y
 	sed 's/\$$ghcver\$$/'"$$(yq -r '.jobs.build.strategy.matrix.ghcver[0]' .github/workflows/haskell.yml)"'/g' \
 		stack.template.yaml >> stack.yaml
 	grep -Ev 'any\.(ghc-boot-th|ghc-prim|rts|base) ' cabal.project.freeze \
-		| sed -rn 's/^\s*any.([^ ]*) ==([^, ]*)([^,]*),?$$/- \1-\2/p' \
+		| sed -rn 's/^(constraints:)?\s*any.([^ ]*) ==([^, ]*)([^,]*),?$$/- \2-\3/p' \
 		>> stack.yaml
 
 flake.lock: .pandoc_version
