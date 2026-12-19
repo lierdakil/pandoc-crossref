@@ -215,8 +215,8 @@ contributions):
 
 <!-- BEGIN CONTRIBUTORS LIST -->
 -   Nikolay Yakimov
--   Rui Chen
 -   gesh
+-   Rui Chen
 -   Raphael Das Gupta
 -   Masamichi Hosoda
 -   Felix Yan
@@ -226,6 +226,7 @@ contributions):
 -   Silas Benson
 -   shutingrz
 -   Shaun Jackman
+-   sdbbs
 -   scoavoux
 -   Salim B
 -   Matthew Salganik
@@ -236,6 +237,7 @@ contributions):
 -   Gleb Popov
 -   Gabriel Nützi
 -   David Arnold
+-   Daeho Ro
 -   Chris Black
 -   Bart Mesuere
 -   Albert
